@@ -85,4 +85,3 @@ schema/security/permission/integration/ยอดหรือคะแนน/conc
 
 หลังทำ ให้เทียบ “คาดไว้ vs เกิดจริง”, ระบุ side effect/config/deploy ที่ยังเหลือ และบันทึกเงื่อนไข reusable
 กลับเข้า skill/project knowledge ตาม [`auto_memory_skill.md`](./auto_memory_skill.md)
-
