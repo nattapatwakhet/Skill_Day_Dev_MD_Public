@@ -60,4 +60,17 @@ git clone --depth 1 "$upstream" "$tmp_dir/upstream"
 Public sync เป็นปลายทางของ private workflow: รับเฉพาะ generic reusable rules หลัง sanitize เท่านั้น ไม่รับ user memory,
 local path, private project knowledge, credentials, production configuration หรือ private work log
 
+## `update skill public` = full behavioral parity
+
+คำสั่งนี้ต้อง inventory private/public ทั้งชุด ไม่ใช่ดูเฉพาะ diff ล่าสุด ทุก private skill/router/workflow/script/validator/index
+ที่เผยแพร่ได้ต้องมีไฟล์ชื่อเดียวกันหรือ explicit mapping ใน `references/public_parity_manifest.md` และให้พฤติกรรมเทียบเท่า
+หลัง rewrite/sanitize แล้ว รักษา decision order, gates, fallback, verification, handoff, learning loop และ Definition of Done
+
+ตัดเฉพาะ identity/preference ที่ไม่ generic, credential/token/env, real path/machine config, private chat/story memory,
+customer/project knowledge, production state และ operational ledgers จริง หลักการที่อนุมานจาก personal/project context แต่ใช้ทั่วไปได้
+ต้องแปลงเป็น generic counterpart ไม่ใช่ทิ้ง capability นั้น
+
+ก่อน publish รันทั้ง `python3 scripts/validate_public_parity.py` และ `bash scripts/validate_public.sh`; unresolved parity หรือ
+privacy failure ต้องเป็นศูนย์
+
 ลบ temporary directory หลังตรวจว่า path มาจาก `mktemp -d` เท่านั้น แล้วสรุปไฟล์ create/edit/delete และส่วนที่ตั้งใจไม่แตะ

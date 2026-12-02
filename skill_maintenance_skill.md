@@ -59,6 +59,10 @@ private brain ของผู้ใช้อาจกำหนดนโยบา
 
 เมื่อ sync เนื้อหาจาก private/internal skill มาที่ชุด public:
 
+ถ้าผู้ใช้สั่ง `update skill public` หรือบอกให้ public ทำงานเหมือน private ให้ทำ full behavioral parity ทั้งชุด:
+inventory ทุก top-level skill และ cross-cutting workflow, สร้างไฟล์ชื่อเดียวกันหรือ explicit generic mapping, sync index/router/script/
+validator และปิด gap ทุก capability ที่เผยแพร่ได้ ตรวจด้วย `scripts/validate_public_parity.py` ก่อน privacy validator
+
 0. diff private↔public ก่อน — เทียบว่าไฟล์ไหน public บางกว่า แล้วเลือกยกเฉพาะส่วน generic
 1. คัดเฉพาะ rule/flow/หลักคิดที่ generic
 2. ห้าม copy private → public ตรงๆ ให้ rewrite/sanitize ก่อนเสมอ

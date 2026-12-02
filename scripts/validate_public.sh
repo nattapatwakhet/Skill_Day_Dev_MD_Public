@@ -13,7 +13,13 @@ for file in $required; do
 done
 [ "$errors" -eq 0 ] && pass 'required public files exist'
 
-private_pattern='/'"'Users/|'"'Downloads/code|nattapatwakhet@|BEGIN (RSA|OPENSSH|EC) PRIVATE KEY|github_pat_|sk-[A-Za-z0-9]'
+if python3 -B "$root/scripts/validate_public_parity.py"; then
+  pass 'private-public top-level behavioral parity'
+else
+  fail 'private-public behavioral parity gap'
+fi
+
+private_pattern='/'"'Users/|'"'Downloads/code|nattapatwakhet@|sak_|sakerp|SAK ERP|ศักดิ์สยาม|BEGIN (RSA|OPENSSH|EC) PRIVATE KEY|github_pat_|sk-[A-Za-z0-9]'
 if rg -n --hidden --glob '!**/.git/**' --glob '!brain_3d/package-lock.json' --glob '!**/validate_public.sh' "$private_pattern" "$root"; then
   fail 'private path, identity or secret-like value found'
 else

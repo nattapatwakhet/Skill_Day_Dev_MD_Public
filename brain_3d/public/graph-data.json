@@ -1,14 +1,14 @@
 {
-  "generatedAt": "2026-11-17T04:56:20.579Z",
-  "nodeCount": 63,
-  "linkCount": 312,
+  "generatedAt": "2026-12-02T07:38:43.598Z",
+  "nodeCount": 96,
+  "linkCount": 380,
   "nodes": [
     {
       "id": "AGENTS.md",
       "name": "AGENTS.md — Day Dev Public Skill",
       "group": "root",
-      "lineCount": 24,
-      "val": 1.12,
+      "lineCount": 27,
+      "val": 1.135,
       "inDegree": 0,
       "realUsageClaude": 0,
       "realUsageCodex": 0,
@@ -18,8 +18,8 @@
       "id": "CLAUDE.md",
       "name": "CLAUDE.md — Day Dev Public Skill",
       "group": "root",
-      "lineCount": 24,
-      "val": 1.12,
+      "lineCount": 27,
+      "val": 1.135,
       "inDegree": 0,
       "realUsageClaude": 0,
       "realUsageCodex": 0,
@@ -29,8 +29,8 @@
       "id": "README.md",
       "name": "Day Dev Public Skill",
       "group": "root",
-      "lineCount": 142,
-      "val": 1.71,
+      "lineCount": 148,
+      "val": 1.74,
       "inDegree": 0,
       "realUsageClaude": 0,
       "realUsageCodex": 0,
@@ -43,6 +43,17 @@
       "lineCount": 15,
       "val": 1.075,
       "inDegree": 0,
+      "realUsageClaude": 0,
+      "realUsageCodex": 0,
+      "realUsage": 0
+    },
+    {
+      "id": "adaptive_innovation_skill.md",
+      "name": "Adaptive Innovation Skill — ถ่ายโอนประสบการณ์ คิดค้น และต่อยอดอย่างมีหลักฐาน",
+      "group": "root",
+      "lineCount": 124,
+      "val": 8.819999999999999,
+      "inDegree": 6,
       "realUsageClaude": 0,
       "realUsageCodex": 0,
       "realUsage": 0
@@ -63,8 +74,19 @@
       "name": "Auto Memory Skill — เรียนรู้กลับเข้าระบบอย่างควบคุมได้",
       "group": "root",
       "lineCount": 71,
-      "val": 3.755,
-      "inDegree": 2,
+      "val": 4.955,
+      "inDegree": 3,
+      "realUsageClaude": 0,
+      "realUsageCodex": 0,
+      "realUsage": 0
+    },
+    {
+      "id": "brain_compaction_skill.md",
+      "name": "Brain Compaction Skill — ทำให้สมองกระชับโดยไม่ทำลายหลักฐาน",
+      "group": "root",
+      "lineCount": 22,
+      "val": 2.31,
+      "inDegree": 1,
       "realUsageClaude": 0,
       "realUsageCodex": 0,
       "realUsage": 0
@@ -84,9 +106,9 @@
       "id": "code_skill.md",
       "name": "Code Skill — หลักการเขียนโค้ดรวม (ใช้ได้ทุกภาษา)",
       "group": "root",
-      "lineCount": 195,
-      "val": 24.775000000000002,
-      "inDegree": 19,
+      "lineCount": 199,
+      "val": 25.995,
+      "inDegree": 20,
       "realUsageClaude": 0,
       "realUsageCodex": 0,
       "realUsage": 0
@@ -106,8 +128,8 @@
       "id": "codeigniter4_skill.md",
       "name": "CodeIgniter 4 Skill — framework PHP (เว็บ backend)",
       "group": "root",
-      "lineCount": 191,
-      "val": 9.155,
+      "lineCount": 194,
+      "val": 9.17,
       "inDegree": 6,
       "realUsageClaude": 0,
       "realUsageCodex": 0,
@@ -120,6 +142,17 @@
       "lineCount": 15,
       "val": 13.075,
       "inDegree": 10,
+      "realUsageClaude": 0,
+      "realUsageCodex": 0,
+      "realUsage": 0
+    },
+    {
+      "id": "context_efficiency_skill.md",
+      "name": "Context Efficiency Skill — อ่านพอให้แม่น ไม่โหลดสมองทั้งคลังทุกงาน",
+      "group": "root",
+      "lineCount": 28,
+      "val": 2.3400000000000003,
+      "inDegree": 1,
       "realUsageClaude": 0,
       "realUsageCodex": 0,
       "realUsage": 0
@@ -150,9 +183,42 @@
       "id": "conversation_log_skill.md",
       "name": "Conversation Log Skill — บันทึกสิ่งที่คุยในแชต",
       "group": "root",
-      "lineCount": 41,
-      "val": 6.005,
+      "lineCount": 47,
+      "val": 6.035,
       "inDegree": 4,
+      "realUsageClaude": 0,
+      "realUsageCodex": 0,
+      "realUsage": 0
+    },
+    {
+      "id": "counterexample_skill.md",
+      "name": "Counterexample / Red-Team Skill — พยายามหักล้างแผนก่อนให้ระบบจริงหักล้าง",
+      "group": "root",
+      "lineCount": 30,
+      "val": 4.75,
+      "inDegree": 3,
+      "realUsageClaude": 0,
+      "realUsageCodex": 0,
+      "realUsage": 0
+    },
+    {
+      "id": "creative_invention_skill.md",
+      "name": "Creative Invention Skill — ค้นคว้า คิดค้น และผลิตงานที่ยังไม่มี workflow สำเร็จรูป",
+      "group": "root",
+      "lineCount": 57,
+      "val": 2.4850000000000003,
+      "inDegree": 1,
+      "realUsageClaude": 0,
+      "realUsageCodex": 0,
+      "realUsage": 0
+    },
+    {
+      "id": "cross_ai_handoff_skill.md",
+      "name": "Cross-AI Handoff Skill — สมองและสถานะร่วมระหว่าง AI",
+      "group": "root",
+      "lineCount": 101,
+      "val": 3.905,
+      "inDegree": 2,
       "realUsageClaude": 0,
       "realUsageCodex": 0,
       "realUsage": 0
@@ -172,9 +238,20 @@
       "id": "debug_skill.md",
       "name": "Debug Skill — วินัยการแก้บั๊ก + บันทึกหลังแก้",
       "group": "root",
-      "lineCount": 99,
-      "val": 9.895,
-      "inDegree": 7,
+      "lineCount": 109,
+      "val": 11.145,
+      "inDegree": 8,
+      "realUsageClaude": 0,
+      "realUsageCodex": 0,
+      "realUsage": 0
+    },
+    {
+      "id": "decision_simulation_skill.md",
+      "name": "Decision Simulation Skill — ทดลองผลของทางเลือกก่อนลงทุนจริง",
+      "group": "root",
+      "lineCount": 12,
+      "val": 3.46,
+      "inDegree": 2,
       "realUsageClaude": 0,
       "realUsageCodex": 0,
       "realUsage": 0
@@ -183,8 +260,8 @@
       "id": "deliverable_skill.md",
       "name": "Deliverable Skill — สร้างไฟล์ส่งมอบ / เอกสาร / อาร์ต",
       "group": "root",
-      "lineCount": 39,
-      "val": 10.795,
+      "lineCount": 48,
+      "val": 10.84,
       "inDegree": 8,
       "realUsageClaude": 0,
       "realUsageCodex": 0,
@@ -202,11 +279,22 @@
       "realUsage": 0
     },
     {
+      "id": "dev_register_sheet_skill.md",
+      "name": "Development Register Sheet Skill",
+      "group": "root",
+      "lineCount": 13,
+      "val": 2.265,
+      "inDegree": 1,
+      "realUsageClaude": 0,
+      "realUsageCodex": 0,
+      "realUsage": 0
+    },
+    {
       "id": "docker_skill.md",
       "name": "Docker Skill — ทะเบียนแอป/บริการเว็บที่รันบน docker",
       "group": "root",
-      "lineCount": 109,
-      "val": 18.345000000000002,
+      "lineCount": 117,
+      "val": 18.385,
       "inDegree": 14,
       "realUsageClaude": 0,
       "realUsageCodex": 0,
@@ -217,7 +305,40 @@
       "name": "Engineering Exploration — ห้ามสรุป \"ทำไม่ได้\" แค่เพราะไม่มี official API/doc",
       "group": "root",
       "lineCount": 104,
-      "val": 2.72,
+      "val": 3.92,
+      "inDegree": 2,
+      "realUsageClaude": 0,
+      "realUsageCodex": 0,
+      "realUsage": 0
+    },
+    {
+      "id": "engineering_work_style_skill.md",
+      "name": "Engineering Work Style — Compatible, Critical, Verifiable",
+      "group": "root",
+      "lineCount": 75,
+      "val": 4.975,
+      "inDegree": 3,
+      "realUsageClaude": 0,
+      "realUsageCodex": 0,
+      "realUsage": 0
+    },
+    {
+      "id": "execution_routing_skill.md",
+      "name": "Execution Routing Skill — เชื่อมคำขอ งาน ความรู้ เครื่องมือ และหลักฐาน",
+      "group": "root",
+      "lineCount": 87,
+      "val": 5.034999999999999,
+      "inDegree": 3,
+      "realUsageClaude": 0,
+      "realUsageCodex": 0,
+      "realUsage": 0
+    },
+    {
+      "id": "external_provider_testing_skill.md",
+      "name": "External Provider Testing Skill",
+      "group": "root",
+      "lineCount": 22,
+      "val": 2.31,
       "inDegree": 1,
       "realUsageClaude": 0,
       "realUsageCodex": 0,
@@ -227,9 +348,20 @@
       "id": "flutter_skill.md",
       "name": "Flutter Skill",
       "group": "root",
-      "lineCount": 292,
-      "val": 10.86,
+      "lineCount": 313,
+      "val": 10.965,
       "inDegree": 7,
+      "realUsageClaude": 0,
+      "realUsageCodex": 0,
+      "realUsage": 0
+    },
+    {
+      "id": "friday_evaluation_skill.md",
+      "name": "Friday Evaluation Skill — วัดว่าฉลาดขึ้นจริงหรือเพียงมีกฎมากขึ้น",
+      "group": "root",
+      "lineCount": 44,
+      "val": 4.819999999999999,
+      "inDegree": 3,
       "realUsageClaude": 0,
       "realUsageCodex": 0,
       "realUsage": 0
@@ -246,12 +378,67 @@
       "realUsage": 0
     },
     {
+      "id": "general_knowledge_skill.md",
+      "name": "General Knowledge Skill",
+      "group": "root",
+      "lineCount": 11,
+      "val": 2.2550000000000003,
+      "inDegree": 1,
+      "realUsageClaude": 0,
+      "realUsageCodex": 0,
+      "realUsage": 0
+    },
+    {
+      "id": "git_workspace_skill.md",
+      "name": "Git Workspace Skill",
+      "group": "root",
+      "lineCount": 14,
+      "val": 2.27,
+      "inDegree": 1,
+      "realUsageClaude": 0,
+      "realUsageCodex": 0,
+      "realUsage": 0
+    },
+    {
+      "id": "google_sheets_skill.md",
+      "name": "Google Sheets Skill",
+      "group": "root",
+      "lineCount": 13,
+      "val": 2.265,
+      "inDegree": 1,
+      "realUsageClaude": 0,
+      "realUsageCodex": 0,
+      "realUsage": 0
+    },
+    {
+      "id": "hermes_agent_skill.md",
+      "name": "Local Agent Runtime Skill",
+      "group": "root",
+      "lineCount": 13,
+      "val": 2.265,
+      "inDegree": 1,
+      "realUsageClaude": 0,
+      "realUsageCodex": 0,
+      "realUsage": 0
+    },
+    {
+      "id": "impact_analysis_skill.md",
+      "name": "Impact Analysis Skill — คิดผลลัพธ์ ผลกระทบ และเงื่อนไขที่คำสั่งยังไม่ได้พูด",
+      "group": "root",
+      "lineCount": 89,
+      "val": 7.445,
+      "inDegree": 5,
+      "realUsageClaude": 0,
+      "realUsageCodex": 0,
+      "realUsage": 0
+    },
+    {
       "id": "javascript_skill.md",
       "name": "JavaScript Skill — ภาษาฐานฝั่ง frontend เว็บ",
       "group": "root",
       "lineCount": 50,
-      "val": 8.45,
-      "inDegree": 6,
+      "val": 9.65,
+      "inDegree": 7,
       "realUsageClaude": 0,
       "realUsageCodex": 0,
       "realUsage": 0
@@ -271,9 +458,20 @@
       "id": "knowledge_application_skill.md",
       "name": "Knowledge Application Skill — นำความจำไปใช้ทำงาน",
       "group": "root",
-      "lineCount": 99,
-      "val": 3.895,
+      "lineCount": 108,
+      "val": 3.94,
       "inDegree": 2,
+      "realUsageClaude": 0,
+      "realUsageCodex": 0,
+      "realUsage": 0
+    },
+    {
+      "id": "machine_storage_skill.md",
+      "name": "machine_storage_skill — เคลียร์ดิสก์ Mac ของ user อย่างปลอดภัย",
+      "group": "root",
+      "lineCount": 39,
+      "val": 2.395,
+      "inDegree": 1,
       "realUsageClaude": 0,
       "realUsageCodex": 0,
       "realUsage": 0
@@ -293,9 +491,20 @@
       "id": "main_skill.md",
       "name": "Main Skill — จุดเริ่มต้น (อ่านไฟล์นี้ก่อนเสมอ)",
       "group": "root",
-      "lineCount": 178,
-      "val": 7.89,
-      "inDegree": 5,
+      "lineCount": 210,
+      "val": 9.25,
+      "inDegree": 6,
+      "realUsageClaude": 0,
+      "realUsageCodex": 0,
+      "realUsage": 0
+    },
+    {
+      "id": "meeting_report_skill.md",
+      "name": "Meeting Report Skill",
+      "group": "root",
+      "lineCount": 15,
+      "val": 2.2750000000000004,
+      "inDegree": 1,
       "realUsageClaude": 0,
       "realUsageCodex": 0,
       "realUsage": 0
@@ -389,12 +598,34 @@
       "realUsage": 0
     },
     {
+      "id": "memory/OUTCOME_FEEDBACK_LEDGER.md",
+      "name": "Outcome Feedback Ledger — Public Template",
+      "group": "memory",
+      "lineCount": 7,
+      "val": 2.2350000000000003,
+      "inDegree": 1,
+      "realUsageClaude": 0,
+      "realUsageCodex": 0,
+      "realUsage": 0
+    },
+    {
       "id": "memory/PROGRESS.md",
       "name": "PROGRESS — template",
       "group": "memory",
       "lineCount": 16,
       "val": 1.08,
       "inDegree": 0,
+      "realUsageClaude": 0,
+      "realUsageCodex": 0,
+      "realUsage": 0
+    },
+    {
+      "id": "memory/RECOMMENDATION_MEMORY.md",
+      "name": "Recommendation Memory — Public Template",
+      "group": "memory",
+      "lineCount": 7,
+      "val": 2.2350000000000003,
+      "inDegree": 1,
       "realUsageClaude": 0,
       "realUsageCodex": 0,
       "realUsage": 0
@@ -444,6 +675,50 @@
       "realUsage": 0
     },
     {
+      "id": "nextjs_skill.md",
+      "name": "Next.js Skill — App Router + TypeScript (เว็บที่ต้องติด SEO)",
+      "group": "root",
+      "lineCount": 92,
+      "val": 2.66,
+      "inDegree": 1,
+      "realUsageClaude": 0,
+      "realUsageCodex": 0,
+      "realUsage": 0
+    },
+    {
+      "id": "ocr_finetune_skill.md",
+      "name": "OCR Fine-tuning Skill",
+      "group": "root",
+      "lineCount": 14,
+      "val": 2.27,
+      "inDegree": 1,
+      "realUsageClaude": 0,
+      "realUsageCodex": 0,
+      "realUsage": 0
+    },
+    {
+      "id": "openclaw_skill.md",
+      "name": "Local Gateway Service Skill",
+      "group": "root",
+      "lineCount": 12,
+      "val": 2.2600000000000002,
+      "inDegree": 1,
+      "realUsageClaude": 0,
+      "realUsageCodex": 0,
+      "realUsage": 0
+    },
+    {
+      "id": "outcome_feedback_skill.md",
+      "name": "Outcome Feedback Skill — เรียนรู้จากผลจริงและคำแก้ของผู้ใช้",
+      "group": "root",
+      "lineCount": 11,
+      "val": 3.455,
+      "inDegree": 2,
+      "realUsageClaude": 0,
+      "realUsageCodex": 0,
+      "realUsage": 0
+    },
+    {
       "id": "permission_skill.md",
       "name": "Permission Skill",
       "group": "root",
@@ -472,6 +747,17 @@
       "lineCount": 107,
       "val": 3.935,
       "inDegree": 2,
+      "realUsageClaude": 0,
+      "realUsageCodex": 0,
+      "realUsage": 0
+    },
+    {
+      "id": "plugin_management_skill.md",
+      "name": "Plugin / Skill / MCP Management Skill",
+      "group": "root",
+      "lineCount": 14,
+      "val": 2.27,
+      "inDegree": 1,
       "realUsageClaude": 0,
       "realUsageCodex": 0,
       "realUsage": 0
@@ -513,9 +799,20 @@
       "id": "progress_skill.md",
       "name": "Progress / Handoff Skill — ไฟล์ความจำงานที่กำลังทำ",
       "group": "root",
-      "lineCount": 127,
-      "val": 7.635,
+      "lineCount": 140,
+      "val": 7.7,
       "inDegree": 5,
+      "realUsageClaude": 0,
+      "realUsageCodex": 0,
+      "realUsage": 0
+    },
+    {
+      "id": "project_learning_skill.md",
+      "name": "Project Learning Skill",
+      "group": "root",
+      "lineCount": 36,
+      "val": 4.779999999999999,
+      "inDegree": 3,
       "realUsageClaude": 0,
       "realUsageCodex": 0,
       "realUsage": 0
@@ -547,8 +844,8 @@
       "name": "React Skill — React (JavaScript, ไม่มี TypeScript)",
       "group": "root",
       "lineCount": 134,
-      "val": 10.07,
-      "inDegree": 7,
+      "val": 11.27,
+      "inDegree": 8,
       "realUsageClaude": 0,
       "realUsageCodex": 0,
       "realUsage": 0
@@ -558,8 +855,30 @@
       "name": "React / TypeScript Skill",
       "group": "root",
       "lineCount": 474,
-      "val": 15.370000000000001,
-      "inDegree": 10,
+      "val": 16.57,
+      "inDegree": 11,
+      "realUsageClaude": 0,
+      "realUsageCodex": 0,
+      "realUsage": 0
+    },
+    {
+      "id": "recommendation_lifecycle_skill.md",
+      "name": "Recommendation Lifecycle Skill — ข้อเสนอไม่หาย ไม่วนซ้ำ และไม่กลายเป็นงานเอง",
+      "group": "root",
+      "lineCount": 17,
+      "val": 2.285,
+      "inDegree": 1,
+      "realUsageClaude": 0,
+      "realUsageCodex": 0,
+      "realUsage": 0
+    },
+    {
+      "id": "references/public_parity_manifest.md",
+      "name": "Private → Public behavioral parity manifest",
+      "group": "reference",
+      "lineCount": 22,
+      "val": 1.11,
+      "inDegree": 0,
       "realUsageClaude": 0,
       "realUsageCodex": 0,
       "realUsage": 0
@@ -598,12 +917,34 @@
       "realUsage": 0
     },
     {
+      "id": "security_scan_skill.md",
+      "name": "Security Scan Skill",
+      "group": "root",
+      "lineCount": 13,
+      "val": 2.265,
+      "inDegree": 1,
+      "realUsageClaude": 0,
+      "realUsageCodex": 0,
+      "realUsage": 0
+    },
+    {
       "id": "skill_maintenance_skill.md",
       "name": "Skill Maintenance — สร้าง/ปรับสกิลในชุดนี้เอง",
       "group": "root",
-      "lineCount": 92,
-      "val": 19.46,
-      "inDegree": 15,
+      "lineCount": 110,
+      "val": 21.95,
+      "inDegree": 17,
+      "realUsageClaude": 0,
+      "realUsageCodex": 0,
+      "realUsage": 0
+    },
+    {
+      "id": "skill_usage_learning_skill.md",
+      "name": "Skill Usage Learning",
+      "group": "root",
+      "lineCount": 23,
+      "val": 2.3150000000000004,
+      "inDegree": 1,
       "realUsageClaude": 0,
       "realUsageCodex": 0,
       "realUsage": 0
@@ -623,9 +964,9 @@
       "id": "update_skill.md",
       "name": "Update Skill — ตรวจ เรียบเรียง พัฒนา และซิงก์ชุดความรู้",
       "group": "root",
-      "lineCount": 47,
-      "val": 3.635,
-      "inDegree": 2,
+      "lineCount": 77,
+      "val": 4.984999999999999,
+      "inDegree": 3,
       "realUsageClaude": 0,
       "realUsageCodex": 0,
       "realUsage": 0
@@ -637,6 +978,17 @@
       "lineCount": 57,
       "val": 4.885,
       "inDegree": 3,
+      "realUsageClaude": 0,
+      "realUsageCodex": 0,
+      "realUsage": 0
+    },
+    {
+      "id": "voice_assistant_skill.md",
+      "name": "Voice Assistant Skill",
+      "group": "root",
+      "lineCount": 11,
+      "val": 2.2550000000000003,
+      "inDegree": 1,
       "realUsageClaude": 0,
       "realUsageCodex": 0,
       "realUsage": 0
@@ -656,9 +1008,9 @@
       "id": "work_flow_skill.md",
       "name": "Work Flow — ตรรกะการทำงาน (เดินตามทีละขั้น)",
       "group": "root",
-      "lineCount": 275,
-      "val": 28.775,
-      "inDegree": 22,
+      "lineCount": 288,
+      "val": 32.44,
+      "inDegree": 25,
       "realUsageClaude": 0,
       "realUsageCodex": 0,
       "realUsage": 0
@@ -686,6 +1038,17 @@
       "realUsage": 0
     },
     {
+      "id": "work_tracker_skill.md",
+      "name": "Work Tracker Skill",
+      "group": "root",
+      "lineCount": 11,
+      "val": 2.2550000000000003,
+      "inDegree": 1,
+      "realUsageClaude": 0,
+      "realUsageCodex": 0,
+      "realUsage": 0
+    },
+    {
       "id": "writing_skill.md",
       "name": "Writing Skill — โดเมนเขียนเนื้อหา",
       "group": "root",
@@ -698,6 +1061,26 @@
     }
   ],
   "links": [
+    {
+      "source": "adaptive_innovation_skill.md",
+      "target": "work_flow_skill.md"
+    },
+    {
+      "source": "adaptive_innovation_skill.md",
+      "target": "impact_analysis_skill.md"
+    },
+    {
+      "source": "adaptive_innovation_skill.md",
+      "target": "engineering_exploration_skill.md"
+    },
+    {
+      "source": "adaptive_innovation_skill.md",
+      "target": "project_learning_skill.md"
+    },
+    {
+      "source": "adaptive_innovation_skill.md",
+      "target": "skill_maintenance_skill.md"
+    },
     {
       "source": "api_skill.md",
       "target": "code_skill.md"
@@ -755,12 +1138,20 @@
       "target": "memory/FRESHNESS_POLICY.md"
     },
     {
+      "source": "brain_compaction_skill.md",
+      "target": "skill_maintenance_skill.md"
+    },
+    {
       "source": "cache_busting_skill.md",
       "target": "react_skill.md"
     },
     {
       "source": "cache_busting_skill.md",
       "target": "deploy_skill.md"
+    },
+    {
+      "source": "code_skill.md",
+      "target": "engineering_work_style_skill.md"
     },
     {
       "source": "code_skill.md",
@@ -903,6 +1294,14 @@
       "target": "review_skill.md"
     },
     {
+      "source": "context_efficiency_skill.md",
+      "target": "execution_routing_skill.md"
+    },
+    {
+      "source": "context_efficiency_skill.md",
+      "target": "debug_skill.md"
+    },
+    {
       "source": "controlled_operation_skill.md",
       "target": "work_flow_skill.md"
     },
@@ -933,6 +1332,14 @@
     {
       "source": "conversation_log_skill.md",
       "target": "work_flow_skill.md"
+    },
+    {
+      "source": "counterexample_skill.md",
+      "target": "impact_analysis_skill.md"
+    },
+    {
+      "source": "creative_invention_skill.md",
+      "target": "adaptive_innovation_skill.md"
     },
     {
       "source": "data_skill.md",
@@ -969,6 +1376,10 @@
     {
       "source": "debug_skill.md",
       "target": "main_skill.md"
+    },
+    {
+      "source": "decision_simulation_skill.md",
+      "target": "adaptive_innovation_skill.md"
     },
     {
       "source": "deliverable_skill.md",
@@ -1031,6 +1442,14 @@
       "target": "permission_skill.md"
     },
     {
+      "source": "execution_routing_skill.md",
+      "target": "main_skill.md"
+    },
+    {
+      "source": "execution_routing_skill.md",
+      "target": "work_flow_skill.md"
+    },
+    {
       "source": "flutter_skill.md",
       "target": "code_skill.md"
     },
@@ -1047,6 +1466,10 @@
       "target": "maestro_testing_skill.md"
     },
     {
+      "source": "friday_evaluation_skill.md",
+      "target": "adaptive_innovation_skill.md"
+    },
+    {
       "source": "frontend_design_skill.md",
       "target": "code_skill.md"
     },
@@ -1061,6 +1484,22 @@
     {
       "source": "frontend_design_skill.md",
       "target": "webapp_testing_skill.md"
+    },
+    {
+      "source": "impact_analysis_skill.md",
+      "target": "work_flow_skill.md"
+    },
+    {
+      "source": "impact_analysis_skill.md",
+      "target": "adaptive_innovation_skill.md"
+    },
+    {
+      "source": "impact_analysis_skill.md",
+      "target": "counterexample_skill.md"
+    },
+    {
+      "source": "impact_analysis_skill.md",
+      "target": "auto_memory_skill.md"
     },
     {
       "source": "javascript_skill.md",
@@ -1113,6 +1552,10 @@
     {
       "source": "karpathy_skill.md",
       "target": "code_skill.md"
+    },
+    {
+      "source": "knowledge_application_skill.md",
+      "target": "engineering_work_style_skill.md"
     },
     {
       "source": "knowledge_application_skill.md",
@@ -1197,6 +1640,10 @@
     {
       "source": "main_skill.md",
       "target": "code_skill.md"
+    },
+    {
+      "source": "main_skill.md",
+      "target": "engineering_work_style_skill.md"
     },
     {
       "source": "main_skill.md",
@@ -1353,6 +1800,146 @@
     {
       "source": "main_skill.md",
       "target": "update_skill.md"
+    },
+    {
+      "source": "main_skill.md",
+      "target": "execution_routing_skill.md"
+    },
+    {
+      "source": "main_skill.md",
+      "target": "adaptive_innovation_skill.md"
+    },
+    {
+      "source": "main_skill.md",
+      "target": "impact_analysis_skill.md"
+    },
+    {
+      "source": "main_skill.md",
+      "target": "context_efficiency_skill.md"
+    },
+    {
+      "source": "main_skill.md",
+      "target": "project_learning_skill.md"
+    },
+    {
+      "source": "main_skill.md",
+      "target": "cross_ai_handoff_skill.md"
+    },
+    {
+      "source": "main_skill.md",
+      "target": "friday_evaluation_skill.md"
+    },
+    {
+      "source": "main_skill.md",
+      "target": "outcome_feedback_skill.md"
+    },
+    {
+      "source": "main_skill.md",
+      "target": "counterexample_skill.md"
+    },
+    {
+      "source": "main_skill.md",
+      "target": "decision_simulation_skill.md"
+    },
+    {
+      "source": "main_skill.md",
+      "target": "recommendation_lifecycle_skill.md"
+    },
+    {
+      "source": "main_skill.md",
+      "target": "brain_compaction_skill.md"
+    },
+    {
+      "source": "main_skill.md",
+      "target": "creative_invention_skill.md"
+    },
+    {
+      "source": "main_skill.md",
+      "target": "general_knowledge_skill.md"
+    },
+    {
+      "source": "main_skill.md",
+      "target": "dev_register_sheet_skill.md"
+    },
+    {
+      "source": "main_skill.md",
+      "target": "google_sheets_skill.md"
+    },
+    {
+      "source": "main_skill.md",
+      "target": "meeting_report_skill.md"
+    },
+    {
+      "source": "main_skill.md",
+      "target": "external_provider_testing_skill.md"
+    },
+    {
+      "source": "main_skill.md",
+      "target": "ocr_finetune_skill.md"
+    },
+    {
+      "source": "main_skill.md",
+      "target": "security_scan_skill.md"
+    },
+    {
+      "source": "main_skill.md",
+      "target": "nextjs_skill.md"
+    },
+    {
+      "source": "main_skill.md",
+      "target": "git_workspace_skill.md"
+    },
+    {
+      "source": "main_skill.md",
+      "target": "plugin_management_skill.md"
+    },
+    {
+      "source": "main_skill.md",
+      "target": "openclaw_skill.md"
+    },
+    {
+      "source": "main_skill.md",
+      "target": "hermes_agent_skill.md"
+    },
+    {
+      "source": "main_skill.md",
+      "target": "voice_assistant_skill.md"
+    },
+    {
+      "source": "main_skill.md",
+      "target": "work_tracker_skill.md"
+    },
+    {
+      "source": "main_skill.md",
+      "target": "machine_storage_skill.md"
+    },
+    {
+      "source": "main_skill.md",
+      "target": "skill_usage_learning_skill.md"
+    },
+    {
+      "source": "nextjs_skill.md",
+      "target": "code_skill.md"
+    },
+    {
+      "source": "nextjs_skill.md",
+      "target": "javascript_skill.md"
+    },
+    {
+      "source": "nextjs_skill.md",
+      "target": "react_skill.md"
+    },
+    {
+      "source": "nextjs_skill.md",
+      "target": "react_type_skill.md"
+    },
+    {
+      "source": "outcome_feedback_skill.md",
+      "target": "friday_evaluation_skill.md"
+    },
+    {
+      "source": "outcome_feedback_skill.md",
+      "target": "memory/OUTCOME_FEEDBACK_LEDGER.md"
     },
     {
       "source": "permission_skill.md",
@@ -1623,6 +2210,14 @@
       "target": "docker_skill.md"
     },
     {
+      "source": "recommendation_lifecycle_skill.md",
+      "target": "impact_analysis_skill.md"
+    },
+    {
+      "source": "recommendation_lifecycle_skill.md",
+      "target": "memory/RECOMMENDATION_MEMORY.md"
+    },
+    {
       "source": "report_skill.md",
       "target": "work_flow_skill.md"
     },
@@ -1865,6 +2460,46 @@
     {
       "source": "work_flow_skill.md",
       "target": "skill_maintenance_skill.md"
+    },
+    {
+      "source": "work_flow_skill.md",
+      "target": "project_learning_skill.md"
+    },
+    {
+      "source": "work_flow_skill.md",
+      "target": "impact_analysis_skill.md"
+    },
+    {
+      "source": "work_flow_skill.md",
+      "target": "execution_routing_skill.md"
+    },
+    {
+      "source": "work_flow_skill.md",
+      "target": "adaptive_innovation_skill.md"
+    },
+    {
+      "source": "work_flow_skill.md",
+      "target": "counterexample_skill.md"
+    },
+    {
+      "source": "work_flow_skill.md",
+      "target": "decision_simulation_skill.md"
+    },
+    {
+      "source": "work_flow_skill.md",
+      "target": "cross_ai_handoff_skill.md"
+    },
+    {
+      "source": "work_flow_skill.md",
+      "target": "friday_evaluation_skill.md"
+    },
+    {
+      "source": "work_flow_skill.md",
+      "target": "outcome_feedback_skill.md"
+    },
+    {
+      "source": "work_flow_skill.md",
+      "target": "update_skill.md"
     },
     {
       "source": "work_flow_skill.md",

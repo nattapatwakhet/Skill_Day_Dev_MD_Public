@@ -145,6 +145,37 @@ main_skill.md  (วิธีคิด + index)
 | [`skill_maintenance_skill.md`](./skill_maintenance_skill.md) | กฎเพิ่ม/ปรับไฟล์ skill ในชุดนี้เอง |
 | [`conversation_log_skill.md`](./conversation_log_skill.md) | บันทึกสิ่งที่คุยในแชต + รายการที่ยังไม่ได้ลง skill (เริ่มเป็น log เปล่า) |
 | [`update_skill.md`](./update_skill.md) | คำสั่ง "update skill" — โหลดเวอร์ชันล่าสุดจาก repo มาเทียบ เอาของใหม่มาปรับใช้ แล้วลบ temp ทิ้ง |
+| **— behavioral parity กับ private workflow —** | public-safe counterparts |
+| [`execution_routing_skill.md`](./execution_routing_skill.md) | เลือก knowledge/tool/fallback/evidence และปิด learning loop |
+| [`adaptive_innovation_skill.md`](./adaptive_innovation_skill.md) | ถ่ายโอนประสบการณ์ คิดค้น และคิดเผื่อโดยไม่ขยาย mutation เกินอำนาจ |
+| [`impact_analysis_skill.md`](./impact_analysis_skill.md) | outcome contract, hidden conditions และผลกระทบตามระดับ |
+| [`context_efficiency_skill.md`](./context_efficiency_skill.md) | อ่านบริบทเท่าที่เปลี่ยนการตัดสินใจโดยไม่จำกัด root-cause investigation |
+| [`project_learning_skill.md`](./project_learning_skill.md) | project knowledge pack, freshness และ targeted verification |
+| [`cross_ai_handoff_skill.md`](./cross_ai_handoff_skill.md) | ส่งต่อ state/evidence/revision guard ข้าม session/agent |
+| [`friday_evaluation_skill.md`](./friday_evaluation_skill.md) | scenario/regression gate สำหรับ routing และ evidence |
+| [`outcome_feedback_skill.md`](./outcome_feedback_skill.md) | เรียนรู้ expected/actual/correction จากผลจริง |
+| [`counterexample_skill.md`](./counterexample_skill.md) | red-team assumption และ failure mode ก่อนงานเสี่ยงสูง |
+| [`decision_simulation_skill.md`](./decision_simulation_skill.md) | จำลองทางเลือกที่ย้อนกลับยากก่อนลงทุนจริง |
+| [`recommendation_lifecycle_skill.md`](./recommendation_lifecycle_skill.md) | ติดตามข้อเสนอโดยไม่ทำหายหรือวนซ้ำ |
+| [`brain_compaction_skill.md`](./brain_compaction_skill.md) | ลดซ้ำ/stale โดยรักษา provenance และ retrieval |
+| [`creative_invention_skill.md`](./creative_invention_skill.md) | creative R&D, prototype และ production QC |
+| [`engineering_work_style_skill.md`](./engineering_work_style_skill.md) | generic counterpart ของ personal engineering/web-build profile |
+| [`general_knowledge_skill.md`](./general_knowledge_skill.md) | คำถามทั่วไปโดยไม่เก็บข้อมูลส่วนตัวใน public |
+| [`dev_register_sheet_skill.md`](./dev_register_sheet_skill.md) | ทะเบียนคุมการพัฒนาจากหลักฐานและ readback |
+| [`google_sheets_skill.md`](./google_sheets_skill.md) | อ่าน/เขียน Sheet แบบ structured, preview และ verify |
+| [`meeting_report_skill.md`](./meeting_report_skill.md) | รายงานประชุมจากหลักฐานโดยไม่เติมข้อมูลที่ไม่มี source |
+| [`external_provider_testing_skill.md`](./external_provider_testing_skill.md) | ทดสอบ provider แยก sandbox/production พร้อม cleanup |
+| [`ocr_finetune_skill.md`](./ocr_finetune_skill.md) | baseline-driven OCR experiment และ PII gate |
+| [`security_scan_skill.md`](./security_scan_skill.md) | security scan scope/evidence/triage โดยไม่รั่ว secret |
+| [`nextjs_skill.md`](./nextjs_skill.md) | Next.js App Router, metadata, SEO และ production config |
+| [`git_workspace_skill.md`](./git_workspace_skill.md) | root+nested repository ownership และ safe Git closure |
+| [`plugin_management_skill.md`](./plugin_management_skill.md) | inventory/source/auth/smoke สำหรับ Skill/Plugin/MCP |
+| [`openclaw_skill.md`](./openclaw_skill.md) | local gateway diagnostics แบบ generic |
+| [`hermes_agent_skill.md`](./hermes_agent_skill.md) | local agent runtime และ shared-brain boundary |
+| [`voice_assistant_skill.md`](./voice_assistant_skill.md) | voice loop, consent, retention และ mutation confirmation |
+| [`work_tracker_skill.md`](./work_tracker_skill.md) | read-only dashboard จาก active progress |
+| [`machine_storage_skill.md`](./machine_storage_skill.md) | storage cleanup แบบ inventory-first/recoverable |
+| [`skill_usage_learning_skill.md`](./skill_usage_learning_skill.md) | เทียบ structural routing กับ anonymized usage evidence |
 
 ---
 

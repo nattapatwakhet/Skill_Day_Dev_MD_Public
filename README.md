@@ -8,6 +8,10 @@ Day Dev เปลี่ยน agent จากผู้ช่วยที่ต�
 โดยแยก **Private workspace brain** ออกจาก **Public reusable skill** อย่างชัดเจน: private เก็บบริบทจริง ส่วน repository นี้
 เก็บเฉพาะ workflow/template ทั่วไปที่ผ่านการ sanitize แล้ว
 
+Public edition รักษา **behavioral parity** กับ private edition: skill, router, workflow, validation, handoff และ learning
+capability ทุกส่วนที่เผยแพร่ได้ต้องมี counterpart ที่ทำงานเทียบเท่า ความต่างมีเฉพาะข้อมูลส่วนตัว ความลับ private memory,
+project/customer knowledge, machine configuration และ operational state จริง
+
 ## ภาพรวมสถาปัตยกรรม
 
 ```text
@@ -105,10 +109,12 @@ skill/day_dev_public/
 
 ```bash
 skill/day_dev_public/scripts/validate_public.sh
+python3 skill/day_dev_public/scripts/validate_public_parity.py
 cd skill/day_dev_public/brain_3d && npm run build
 ```
 
-Validator ตรวจไฟล์จำเป็น, consultation-first contract, privacy markers, Markdown links, index coverage และ Docker Compose syntax
+Validator ตรวจไฟล์จำเป็น, private-public capability parity, consultation-first contract, privacy markers, Markdown links,
+index coverage และ Docker Compose syntax
 
 ## Public-safe policy
 
@@ -116,12 +122,12 @@ Validator ตรวจไฟล์จำเป็น, consultation-first contrac
 
 ## Private → Public sync
 
-1. diff private และ public เพื่อหา generic delta
-2. แยก rule/pattern ออกจากประวัติและข้อมูลเฉพาะงาน
-3. rewrite/sanitize ชื่อบุคคล path โปรเจกต์ host credential และค่าจริง
-4. ตรวจ conflict, freshness, provenance และลิงก์
-5. อัปเดต README/ภาพ/ตัวอย่างเมื่อวิธีใช้เปลี่ยน
-6. รัน validator และ build ก่อน publish
+1. inventory private/public ทั้งชุดและสร้าง parity matrix ไม่ใช่ดูเฉพาะ diff ล่าสุด
+2. ทุก capability ที่เผยแพร่ได้ต้องมีไฟล์ชื่อเดียวกันหรือ explicit mapping ใน `references/public_parity_manifest.md`
+3. แยก reusable rule/flow จากประวัติและ operational data แล้ว rewrite/sanitize identity, path, project, host และ secret
+4. รักษาลำดับตัดสินใจ, authority gates, fallback, verification, handoff, learning loop และ Definition of Done
+5. ตรวจ conflict, freshness, provenance, privacy, index และลิงก์; อัปเดต README/ภาพ/ตัวอย่างเมื่อ flow เปลี่ยน
+6. รัน parity validator, public validator และ build ก่อน publish
 
 Public ไม่ใช่สำเนาทั้งหมดของ private แต่เป็น “ฉบับแจกจ่าย” ที่รักษาความสามารถทั่วไปโดยไม่เผยบริบทของเจ้าของ
 

@@ -150,6 +150,19 @@ type annotation, import philosophy
 > deliverable / research / data / writing **ไม่ได้ห้ามใช้กับ code** — มันเสริมกันได้
 > เลือกตามว่า "งานนี้ต้องทำอะไรบ้าง" ไม่ใช่ "งานนี้เป็นประเภทเดียวคืออะไร"
 
+### Cross-cutting passes ที่ใช้ให้เท่ากับ private workflow
+
+- งานในโปรเจกต์จริง → [`project_learning_skill.md`](./project_learning_skill.md) + source สดเฉพาะ execution path
+- งานเปลี่ยนหลายชั้น/มี hidden condition → [`impact_analysis_skill.md`](./impact_analysis_skill.md)
+- งานต้องเลือก knowledge/tool/fallback/evidence → [`execution_routing_skill.md`](./execution_routing_skill.md)
+- งานต้องต่อยอด/คิดเผื่อ/ถ่ายโอนประสบการณ์ → [`adaptive_innovation_skill.md`](./adaptive_innovation_skill.md)
+- งานเสี่ยงสูงหรือย้อนกลับยาก → [`counterexample_skill.md`](./counterexample_skill.md) และ
+  [`decision_simulation_skill.md`](./decision_simulation_skill.md)
+- งานข้าม session/agent → [`cross_ai_handoff_skill.md`](./cross_ai_handoff_skill.md) พร้อม revision guard
+- ปิดงานสำคัญ → [`friday_evaluation_skill.md`](./friday_evaluation_skill.md),
+  [`outcome_feedback_skill.md`](./outcome_feedback_skill.md) และ recommendation lifecycle เมื่อมีข้อเสนอค้าง
+- `update skill public` → full behavioral parity ตาม [`update_skill.md`](./update_skill.md) ไม่ใช่ incremental delta อย่างเดียว
+
 ---
 
 ## [4] งานนี้ต้อง "ดู/คุมหน้าจอ" ไหม? → `controlled_operation_skill.md`
