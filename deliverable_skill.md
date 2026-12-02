@@ -36,3 +36,12 @@
 
 > ถ้าเนื้อหาในไฟล์ส่งมอบเป็นการสรุปงาน eng ให้คนไม่ใช่ dev → จัดถ้อยคำด้วย [`report_skill.md`](./report_skill.md) ก่อน แล้วค่อยลงสกิล format
 > ถ้าจะสร้าง/ปรับ "สกิล" เอง → [`skill_maintenance_skill.md`](./skill_maintenance_skill.md)
+
+## อัปโฟลเดอร์เอกสารขึ้น cloud drive แล้ว error / Folder upload errors
+
+- macOS Finder สร้างไฟล์ซ่อน `.DS_Store` ในทุกโฟลเดอร์ที่เปิด และบริการ cloud drive บางตัวปฏิเสธไฟล์นี้ตอนอัปทั้งโฟลเดอร์
+  → ลบด้วย `find <folder> -name .DS_Store -delete` (เก็บรายชื่อที่ลบไว้ก่อน) และอย่าเปิดโฟลเดอร์ใน Finder จนอัปเสร็จ
+- ถ้าผู้ใช้จำข้อความ error ได้ไม่ครบ อย่าเดาจากคำบางส่วน (เช่นเห็นคำว่า "data" แล้วสรุปว่าเป็นไฟล์ใหญ่) — ขอภาพ error จริง
+  หรือตรวจสาเหตุที่พบบ่อยก่อน
+- Finder creates hidden `.DS_Store` files that some cloud drives reject on folder upload; delete them (log the list first)
+  and do not reopen the folder in Finder until the upload finishes. Ask for the exact error instead of guessing from fragments.

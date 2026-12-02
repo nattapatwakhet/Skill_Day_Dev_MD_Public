@@ -1,5 +1,9 @@
 # Code Skill — หลักการเขียนโค้ดรวม (ใช้ได้ทุกภาษา)
 
+ใช้ [`engineering_work_style_skill.md`](./engineering_work_style_skill.md) เป็น compiled workflow สำหรับคิด วิเคราะห์
+แบ่งงาน และทดสอบ โดยไม่ต้องเปิด memory/history ทั้งหมดทุกงาน; convention เดิมเป็น compatibility baseline แต่เสนอ
+ทางเลือกที่ดีกว่าได้พร้อม migration และ proof plan
+
 มาจาก [`work_flow_skill.md`](./work_flow_skill.md) ขั้น [3.1] — ทุกงาน **code** อ่านไฟล์นี้ก่อน
 ไฟล์นี้รวมหลักการที่ใช้ร่วมได้หลายภาษา จากนั้นค่อยลงไฟล์เฉพาะภาษา
 

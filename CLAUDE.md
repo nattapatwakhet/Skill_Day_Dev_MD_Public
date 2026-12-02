@@ -21,3 +21,6 @@
 คำสั่ง `update skill` ให้ใช้ `update_skill.md`: ตรวจ delta แล้วเรียบเรียง/ลดซ้ำ/ตรวจ conflict-freshness-provenance
 ของ memory, workflow rules และ knowledge ก่อน validate/commit/push; ห้ามทำให้ Git สะอาดด้วยการ commit secret,
 generated/build/cache/backup หรือ deletion ที่ provenance ไม่ชัด
+
+ทุกแพลตฟอร์มที่ใช้ชุดนี้ต้องเป็น shared brain/identity เดียวกัน ต่างกันเฉพาะ model/runtime/tool; `update skill`
+ต้องพัฒนาความถูกต้อง ความตรงเป้าหมาย/ความต้องการผู้ใช้ ความครอบคลุม การคิดเผื่อ ความกระชับ และการเรียนรู้จากผลจริง

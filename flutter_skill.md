@@ -134,6 +134,27 @@ Future loadData() async { ... }
 - หลัง `await` → get fresh context จาก `Get.overlayContext ?? Get.context`
 - Close loading dialog: `if (Get.isDialogOpen == true) { Get.back(); }`
 - Fire-and-forget → ใช้ `unawaited(...)` และ import `dart:async`
+- native permission sheet อาจส่ง lifecycle `resumed` ระหว่าง initial permission chain; ถ้า resume handler เปิด dialog,
+  navigation หรือโหลดข้อมูล ให้เริ่ม observer/เปิด gate หลัง permission chain จบ และ `await` งานที่ต้องเรียงลำดับ
+- navigation ที่เริ่มจาก tap ต้องมี re-entry/single-flight guard กัน route ซ้อนระหว่าง transition
+- ถ้า route ชนิดเดียวกันเปิดใหม่ได้ขณะ route เก่ากำลัง dispose ห้ามใช้ dependency key เดียวร่วมกับ `force delete`;
+  ใช้ tag ไม่ซ้ำต่อ route และส่ง tag เดียวกันเข้า binding กับ `Get.find` เพื่อให้แต่ละ route ลบได้เฉพาะ controller ของตัวเอง
+
+## Reactive validation และ async refresh
+
+- validator ต้องเป็น pure function: คืน error text หรือ `null` เท่านั้น ห้ามเขียน Rx, เรียก `setState` หรือทำ side effect
+  เพราะ framework อาจเรียก validator ระหว่าง build แล้วเกิด `setState() or markNeedsBuild() called during build`
+- อัปเดต validation state ผ่าน `onChanged`, การเลือก/ล้างค่า และ boundary ก่อน submit; ตอน submit ให้ validate ก่อนแล้วค่อย sync state
+- API refresh ที่อาจมาจาก start/resume/tap พร้อมกันให้ใช้ shared in-flight Future หรือ request identity แทน loading bool แล้ว return
+  เพื่อให้ caller รอผลเดียวกันและไม่ยิง request ซ้อน
+- periodic refresh ต้องคำนวณ TTL ที่เหลือ, cancel timer ตอน background, ตรวจ permission/cache ใหม่ตอน resume และ cancel timer เดิมก่อนสร้างใหม่
+- resume flow ที่มี auth/token check ต้องตรวจ session ก่อน API อื่น และหยุด downstream flow ทันทีถ้า session ถูกล้างระหว่างตรวจ
+
+## Remote image ที่ URL เดิมถูกเขียนทับ
+
+- หลัง upload สำเร็จให้แยก data refresh ออกจาก image-cache invalidation; ถ้า server คืน URL เดิม ให้ evict/l้าง cache เก่า
+  และเพิ่ม revision/key ที่เปลี่ยนเมื่อรูปเปลี่ยนเพื่อบังคับ widget โหลดใหม่
+- อย่าแก้ HTTP header หรือ parser จากอาการรูปเก่าจนกว่าจะยืนยัน upload result, response และ cache layer แยกกัน
 
 ---
 

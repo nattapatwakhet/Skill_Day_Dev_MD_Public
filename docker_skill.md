@@ -72,6 +72,14 @@
 - ถ้า sandbox เข้า Docker/localhost ไม่ได้หรือ endpoint ตอบไม่ได้เพราะ environment ให้แยกสาเหตุ environment ออกจาก bug ของ code
 - การทดสอบผ่าน Docker/localhost บนเครื่อง user อาจต้องขอสิทธิ์รันคำสั่งตาม policy ก่อน
 
+## Frontend bind mount กับ `node_modules` volume
+
+- ถ้า Compose bind mount source จาก host แต่แยก `/app/node_modules` เป็น anonymous/named volume การรัน `npm install`
+  บน host ไม่ได้อัปเดต dependency ภายใน container
+- หลังเปลี่ยน `package.json` หรือ lockfile ให้ recreate เฉพาะ frontend service เพื่อให้ install command ของ container ทำงานใหม่
+- ยืนยันด้วย `docker exec <container> npm ls <package> --depth=0`, จากนั้น build ใน container และ smoke test host port จริง
+  ก่อนสรุปว่า dependency พร้อมใช้
+
 ## PHP extension บน Docker image — `ext-intl` (CodeIgniter 4)
 
 CI4 ต้องมี `ext-intl` สำหรับ localization + `NumberFormatter` / `IntlDateFormatter`

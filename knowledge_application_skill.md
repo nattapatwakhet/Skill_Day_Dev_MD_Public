@@ -1,5 +1,14 @@
 # Knowledge Application Skill — นำความจำไปใช้ทำงาน
 
+## Fast path
+
+ห้ามเปิด memory/history/progress ทั้งหมดโดยอัตโนมัติ งานที่คำขอและ source ปัจจุบันพอให้ตัดสินใจให้ใช้ compiled skill
+แล้วลงมือได้ เปิดความจำเฉพาะเมื่อเป็น resume, อ้างอดีต, ต้องรู้ deploy/decision state, พบ conflict หรือมี evidence gap;
+รายละเอียดอยู่ใน [`engineering_work_style_skill.md`](./engineering_work_style_skill.md)
+
+แต่คำถามว่าเคยทำอะไร ทำถึงไหน เป็นอย่างไร ทำอะไรต่อ ใช้วิธีไหน หรือไฟล์อยู่ตรงไหน เป็นคำถามที่ต้องใช้ memory โดยตรง:
+เริ่ม current status → progress เจ้าของงาน → work log/project decision ตามสิ่งที่ถาม แล้วตรวจ source สดเฉพาะจุดที่อาจ drift
+
 มาจาก [`work_flow_skill.md`](./work_flow_skill.md) ใช้เมื่อคำขอต้องอาศัยความรู้ข้ามแชต ประวัติโปรเจกต์ หลักการเดิม หรือการตัดสินใจจากหลายโดเมน
 
 เป้าหมายคือเปลี่ยน memory ให้เป็นการกระทำที่ตรวจสอบได้ ไม่ใช่เพียงจำได้หรือคัดคำตอบเก่า

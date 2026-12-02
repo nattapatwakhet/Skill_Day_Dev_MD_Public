@@ -95,6 +95,7 @@ main_skill.md  (วิธีคิด + index)
 | [`work_flow_skill.md`](./work_flow_skill.md) | ตรรกะ/ลำดับการทำงาน — เริ่มที่นี่หลังอ่าน main |
 | [`project_structure_skill.md`](./project_structure_skill.md) | โครงสร้างโปรเจคทั้งหมด (workspace + Flutter lib/ + React src/) |
 | [`code_skill.md`](./code_skill.md) | หลักการเขียน code ที่ใช้ร่วมทุกภาษา (naming, scope, rename, type) |
+| [`engineering_work_style_skill.md`](./engineering_work_style_skill.md) | compiled workflow: targeted retrieval, analysis/partition/test loop และ existing-style baseline ที่ยังเสนอปรับปรุงได้ |
 | [`coding_principles_skill.md`](./coding_principles_skill.md) | hub หลักคิดการเขียนโค้ด → karpathy + ponytail |
 | [`karpathy_skill.md`](./karpathy_skill.md) | คิดก่อนเขียน + simplicity + surgical + goal-driven |
 | [`ponytail_skill.md`](./ponytail_skill.md) | ขี้เกียจอย่างฉลาด: บันได YAGNI + intensity + `ponytail:` debt |

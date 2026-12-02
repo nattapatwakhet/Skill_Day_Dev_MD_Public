@@ -19,9 +19,23 @@
 - user สั่ง "update skill" (โหลดเวอร์ชันล่าสุดจาก repo มาปรับใช้) → ใช้ [`update_skill.md`](./update_skill.md)
 - ทุก `update skill` ต้องทำ Knowledge Refinement ด้วย: เรียบเรียง memory/กฎ/ความรู้ใน delta, ลดซ้ำ, ตรวจ conflict,
   freshness และ provenance; คำสั่ง “ทุกเรื่อง/ทั้งหมด” จึงขยายเป็น full authored-corpus audit
+- เมื่อใช้ชุด skill ผ่านหลายแพลตฟอร์ม ให้ถือเป็น shared brain/identity เดียว ต่างกันเฉพาะ model/runtime/tool;
+  update ต้องพัฒนาความถูกต้อง ความตรงเป้าหมาย ความครอบคลุม การคิดเผื่อ ความกระชับ และ learning จากผลจริง
+  พร้อม evidence/scenario gate ไม่สร้าง memory fork เฉพาะแพลตฟอร์ม
+- ทุก `update skill` ต้องแยกตรวจสองเรื่องต่อแพลตฟอร์ม: (1) chat/session delta ที่ API, export หรือ local store เปิดให้อ่าน
+  และ (2) capability inventory ของ Skill/Plugin/MCP. โหลดหรือติดตั้งเฉพาะสิ่งที่ขาดและรองรับจริง; สิ่งที่ portable ให้ใช้
+  canonical loader/source เดียว ส่วนของเฉพาะ provider ให้ลงทะเบียนชื่อเทียบเท่าและข้อจำกัดแทนการบังคับคัดลอก
+- ทะเบียนต้องเก็บ platform, canonical capability, implementation/alias, installed/enabled/auth state, เวลา/source ที่ตรวจ
+  และหลักฐาน smoke test. ห้ามคัด token, cookie, OAuth session, password หรือ provider config ข้ามแพลตฟอร์ม
+- รายงาน coverage แยก fresh-read, historical checkpoint, local-only, opaque/unreadable, login-required และ unsupported;
+  จำนวนไฟล์ cache หรือ local session ไม่ใช่หลักฐานว่าอ่านแชต cloud ทั้งบัญชีครบ
 
 สำหรับชุด public: รับเฉพาะเนื้อหาที่เป็นความรู้ทั่วไปและเผยแพร่ได้เท่านั้น
 ห้ามใส่ path เครื่องจริง ชื่อโปรเจคภายใน service จริง หรือข้อมูลลับ
+
+private brain ของผู้ใช้อาจกำหนดนโยบายให้เก็บ story memory ทุกเรื่องและข้อมูลลับได้เมื่อผู้ใช้ยืนยันชัด แต่การ sync
+มายัง public ต้อง rewrite/sanitize เสมอ: ส่งได้เฉพาะหลักคิดเรื่อง two-layer memory (story + operational) และ opt-in policy
+ห้ามส่ง story, identity, credential หรือค่าจริงจาก private corpus
 
 ## กฎการสร้าง/แก้ไฟล์ในชุดนี้
 

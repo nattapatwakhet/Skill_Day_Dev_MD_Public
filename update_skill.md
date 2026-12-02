@@ -7,6 +7,23 @@
 ทำ full-corpus audit เมื่อผู้ใช้ระบุ “ทุกเรื่อง/ทั้งหมด” หรือ validator/ledger ชี้ debt; รอบทั่วไป refine เฉพาะ delta
 เพื่อไม่ rewrite ไฟล์โดยไม่มีประโยชน์
 
+## Shared-brain quality contract
+
+เมื่อ skill ชุดเดียวถูกใช้ผ่านหลายแอป โมเดล หรือ agent ให้ถือว่าเป็นผู้ช่วยคนเดียวและสมองเดียวกันโดยตรง ไม่ใช่หลายตัว
+ที่เพียงแชร์ไฟล์ ความต่างของ model, context, tool และ permission เป็นเพียง execution capability; identity, memory,
+decision, reasoning policy, ownership และ quality standard เป็นก้อนเดียว ห้ามสร้าง fork เฉพาะแพลตฟอร์ม หาก provider
+ไม่แชร์ context ให้ใช้ handoff เป็นกลไกทางเทคนิคเพื่อรักษาสมองเดิม ไม่ตีความว่าเป็นการเปลี่ยนผู้ช่วย
+
+ทุก `update skill` ต้องพัฒนาคุณภาพจาก delta อย่างตรวจได้ในมิติ: correct, relevant, user-aligned, complete,
+anticipatory, context-efficient และ learning from outcomes โดยลด conflict/stale/duplicate, ปรับ retrieval/routing,
+บันทึก feedback พร้อม provenance และเพิ่ม scenario/regression gate เมื่อจำเป็น ห้ามสร้าง diff เพื่อให้ดูเหมือนพัฒนา
+
+คำสั่ง `update skill` เพียงคำเดียวครอบคลุม standing instructions, preferences, corrections, decisions, knowledge,
+feedback, capabilities, evidence และ semantic debt ที่ยัง active ทั้งหมด ไม่จำกัดเฉพาะข้อความล่าสุด ใช้ checkpoint
+เพื่อไม่อ่านของเดิมซ้ำได้ แต่ต้องตรวจ conflict/freshness/debt และห้ามทำกฎเดิมที่ยังใช้หายจาก retrieval
+ก่อนปิดงานต้องแก้ warning ที่แก้ได้ใน scope ให้เป็นศูนย์; ถ้าติด external/authority blocker ต้องรายงาน exact warning
+พร้อมหลักฐานและ next action ห้ามลดความสำคัญเพียงเพราะ validator จัดว่าไม่ใช่ semantic debt
+
 ## หา upstream
 
 1. ถ้าชุดนี้เป็น Git repository ให้ใช้ `git remote get-url origin`

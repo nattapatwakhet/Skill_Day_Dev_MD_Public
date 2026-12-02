@@ -13,6 +13,9 @@
 ## กฎหลัก (CI4)
 
 - โครงสร้าง: `app/Controllers` · `app/Models` · `app/Config` · `app/Libraries` (namespace `App\...`)
+- ถ้าโปรเจกต์มี Model layer ให้ Controller/Filter รับ request/response, Service ทำ orchestration/transaction และให้ Model
+  เป็นเจ้าของ table/query; หลัง refactor ขนาดใหญ่ควรมี regression test สแกน direct database access ใน Controller/Service
+  โดยยอมข้อยกเว้นเฉพาะที่มี contract/เหตุผลชัด ไม่ถือโค้ดเดิมว่าถูกอัตโนมัติ
 - ใช้ Model class (`extends CodeIgniter\Model`) + Query Builder / binding — ห้าม concat ค่า user
 - route ใน `app/Config/Routes.php`
 - ใช้ `\Config\Services::...`, filters สำหรับ auth/CORS

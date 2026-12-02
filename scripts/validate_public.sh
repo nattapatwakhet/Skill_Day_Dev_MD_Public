@@ -1,5 +1,6 @@
 #!/usr/bin/env bash
 set -u
+export PATH="/opt/homebrew/bin:/usr/local/bin:$PATH"
 
 root=$(CDPATH= cd -- "$(dirname -- "$0")/.." && pwd)
 errors=0
@@ -37,7 +38,7 @@ for file in "$root"/*_skill.md; do
 done
 if [ "$missing_index" -eq 0 ]; then pass 'all top-level skills indexed'; else fail "$missing_index skills absent from main index"; fi
 
-ROOT="$root" ruby <<'RUBY'
+ROOT="$root" ruby -E UTF-8:UTF-8 <<'RUBY'
 root = ENV.fetch('ROOT')
 bad = []
 Dir.glob(File.join(root, '**', '*.md')).each do |file|
