@@ -73,6 +73,16 @@
 - ถ้าต้องนับ bucket ของสถานะหลัง filter ให้ unset เฉพาะ field สถานะที่กำลัง group แล้วคง filter อื่นไว้
   เช่น user id, search, date, draft/status หลัก เพื่อให้ count ของทุก bucket ยังเทียบกันได้
 - ชื่อ field response ใหม่ต้องไม่ทับความหมาย field เดิม ถ้าต้องรักษา backward compatibility ให้เพิ่ม field ใหม่คู่กัน
+- list, filtered count และ page count ต้องใช้ authorization/visibility/search predicate ชุดเดียวกัน; ห้ามนับก่อนแล้วกรองสิทธิ์
+  ภายหลัง เพราะจะเปิดเผยจำนวนที่มองไม่เห็นและทำให้หน้าสุดท้ายว่าง
+
+## เวลาแอปกับฐานข้อมูลต้องเป็น invariant เดียวกัน
+
+- การตั้ง PHP/app timezone อย่างเดียวไม่เปลี่ยน `CURRENT_TIMESTAMP`, `CURDATE()` หรือ connection ของฐานข้อมูลเสมอไป;
+  ให้กำหนด database session timezone ตอนเปิด connection/bootstrap และมี test เปรียบเทียบเวลาที่แอปเขียนกับเวลาที่ DB สร้างเอง
+- ก่อนเปลี่ยน timezone ของระบบที่มีข้อมูลเดิม ให้สำรองและจำแนกก่อนว่า timestamp เดิมเป็น UTC, local time หรือมี timezoneปนกัน;
+  ห้ามบวก/ลบชั่วโมงทั้งตารางจากการคาดเดา และต้องตรวจ boundary ข้ามวันกับงาน schedule/report หลัง migration
+- response ควรมี contract ชัดว่า timestamp เป็น timezone ใด; client แปลงเพื่อแสดงผลได้ แต่ห้ามชดเชย offset ซ้ำเพื่อกลบ config ฝั่ง server
 
 ## GET params / control flags
 

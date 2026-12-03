@@ -19,3 +19,15 @@ real local configuration, customer/project data, production state and operationa
 
 Every other top-level private `*_skill.md` must exist under the same public filename. Run
 `python3 scripts/validate_public_parity.py` beside the private checkout to verify the live denominator.
+
+## Script parity
+
+- Reusable generic utilities are copied under the same filename, including handoff, corpus/compaction/contradiction audits,
+  workspace/project inventories, document/OCR helpers, evaluation, usage analysis and export helpers.
+- `validate_brain.sh` maps to the stricter public-safe `validate_public.sh`.
+- Intentionally excluded scripts are represented by deterministic filename hashes in `scripts/validate_public_parity.py`
+  so the public validator can detect drift without publishing private product names. They cover project-specific tests,
+  organization/version-specific templates, private document examples, private traceability artifacts and local cleanup.
+  Their reusable principles live in the public domain skills instead.
+- The validator fails if a new private script has neither a direct public counterpart, an explicit mapping nor an explicit
+  exclusion, preventing silent drift after future `update skill public` runs.
